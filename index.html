@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3 - Advanced Web Development</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Task 3 - Advanced Styling & JavaScript</h1>
+    <p>This page demonstrates responsive design, an interactive quiz, and live API data.</p>
+  </header>
+
+  <!-- Responsive Layout -->
+  <section class="responsive-section">
+    <h2>Responsive Layout Example</h2>
+    <div class="grid-container">
+      <div class="box">Box 1</div>
+      <div class="box">Box 2</div>
+      <div class="box">Box 3</div>
+      <div class="box">Box 4</div>
+    </div>
+  </section>
+
+  <!-- Interactive Quiz -->
+  <section class="quiz-section">
+    <h2>Quick Quiz</h2>
+    <div id="quiz">
+      <p>Q1: What does HTML stand for?</p>
+      <button onclick="checkAnswer(this, true)">HyperText Markup Language</button>
+      <button onclick="checkAnswer(this, false)">HighText Machine Language</button>
+
+      <p>Q2: Which CSS property changes text color?</p>
+      <button onclick="checkAnswer(this, true)">color</button>
+      <button onclick="checkAnswer(this, false)">font-color</button>
+
+      <p>Q3: Which keyword is used to declare a variable in JavaScript?</p>
+      <button onclick="checkAnswer(this, true)">let</button>
+      <button onclick="checkAnswer(this, false)">variable</button>
+    </div>
+    <p id="quizResult"></p>
+  </section>
+
+  <!-- API Fetch -->
+  <section class="api-section">
+    <h2>Random Joke API</h2>
+    <button onclick="getJoke()">Get a Joke</button>
+    <p id="jokeDisplay"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Internship Task 3 | ApexPlanet</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

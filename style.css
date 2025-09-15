@@ -1,0 +1,94 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+
+header {
+  background: #673AB7;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Sections */
+section {
+  padding: 20px;
+  margin: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Responsive Layout */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.box {
+  background: #03A9F4;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+}
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Quiz */
+.quiz-section button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+.quiz-section button:hover {
+  background: #388E3C;
+}
+#quizResult {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* API Section */
+.api-section button {
+  padding: 10px 20px;
+  border: none;
+  background: #FF5722;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.api-section button:hover {
+  background: #E64A19;
+}
+#jokeDisplay {
+  margin-top: 15px;
+  font-size: 18px;
+  font-style: italic;
+  color: #444;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
